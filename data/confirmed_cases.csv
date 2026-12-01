@@ -1,0 +1,260 @@
+customer_id,typology,outcome
+K20001,mule,SAR filed
+K20010,scam victim,SAR filed
+K20012,scam victim,SAR filed
+K20017,scam victim,SAR filed
+K20027,structurer,SAR filed
+K20038,structurer,SAR filed
+K20074,mule,SAR filed
+K20076,mule,SAR filed
+K20081,structurer,SAR filed
+K20086,scam victim,SAR filed
+K20095,scam victim,SAR filed
+K20101,scam victim,SAR filed
+K20141,structurer,SAR filed
+K20143,scam victim,SAR filed
+K20146,scam victim,SAR filed
+K20157,scam victim,SAR filed
+K20158,scam victim,SAR filed
+K20161,mule,SAR filed
+K20205,scam victim,SAR filed
+K20223,structurer,SAR filed
+K20230,structurer,SAR filed
+K20232,structurer,SAR filed
+K20240,scam victim,SAR filed
+K20246,mule,SAR filed
+K20269,scam victim,SAR filed
+K20274,mule,SAR filed
+K20276,mule,SAR filed
+K20291,mule,SAR filed
+K20315,scam victim,SAR filed
+K20316,structurer,SAR filed
+K20318,scam victim,SAR filed
+K20320,mule,SAR filed
+K20329,scam victim,SAR filed
+K20336,mule,SAR filed
+K20349,scam victim,SAR filed
+K20358,mule,SAR filed
+K20372,mule,SAR filed
+K20373,structurer,SAR filed
+K20390,mule,SAR filed
+K20416,scam victim,SAR filed
+K20431,mule,SAR filed
+K20436,scam victim,SAR filed
+K20446,scam victim,SAR filed
+K20453,mule,SAR filed
+K20469,mule,SAR filed
+K20482,scam victim,SAR filed
+K20497,scam victim,SAR filed
+K20499,scam victim,SAR filed
+K20512,mule,SAR filed
+K20537,structurer,SAR filed
+K20545,mule,SAR filed
+K20571,scam victim,SAR filed
+K20588,scam victim,SAR filed
+K20589,scam victim,SAR filed
+K20621,scam victim,SAR filed
+K20626,scam victim,SAR filed
+K20629,scam victim,SAR filed
+K20647,structurer,SAR filed
+K20687,mule,SAR filed
+K20692,scam victim,SAR filed
+K20705,structurer,SAR filed
+K20726,scam victim,SAR filed
+K20730,structurer,SAR filed
+K20747,mule,SAR filed
+K20764,mule,SAR filed
+K20769,scam victim,SAR filed
+K20774,scam victim,SAR filed
+K20776,scam victim,SAR filed
+K20785,structurer,SAR filed
+K20788,structurer,SAR filed
+K20794,structurer,SAR filed
+K20805,structurer,SAR filed
+K20822,mule,SAR filed
+K20830,mule,SAR filed
+K20838,scam victim,SAR filed
+K20845,mule,SAR filed
+K20857,scam victim,SAR filed
+K20872,scam victim,SAR filed
+K20885,mule,SAR filed
+K20888,structurer,SAR filed
+K20889,mule,SAR filed
+K20901,mule,SAR filed
+K20944,scam victim,SAR filed
+K20950,mule,SAR filed
+K20964,mule,SAR filed
+K20971,structurer,SAR filed
+K20989,structurer,SAR filed
+K20991,scam victim,SAR filed
+K20998,scam victim,SAR filed
+K21011,mule,SAR filed
+K21013,mule,SAR filed
+K21019,mule,SAR filed
+K21026,structurer,SAR filed
+K21027,scam victim,SAR filed
+K21054,scam victim,SAR filed
+K21055,scam victim,SAR filed
+K21060,mule,SAR filed
+K21068,scam victim,SAR filed
+K21075,mule,SAR filed
+K21077,scam victim,SAR filed
+K21092,scam victim,SAR filed
+K21100,structurer,SAR filed
+K21107,structurer,SAR filed
+K21112,mule,SAR filed
+K21124,structurer,SAR filed
+K21129,structurer,SAR filed
+K21150,mule,SAR filed
+K21153,scam victim,SAR filed
+K21154,scam victim,SAR filed
+K21155,scam victim,SAR filed
+K21165,mule,SAR filed
+K21173,structurer,SAR filed
+K21191,scam victim,SAR filed
+K21196,structurer,SAR filed
+K21203,mule,SAR filed
+K21224,scam victim,SAR filed
+K21228,mule,SAR filed
+K21251,scam victim,SAR filed
+K21269,mule,SAR filed
+K21273,scam victim,SAR filed
+K21298,scam victim,SAR filed
+K21327,mule,SAR filed
+K21331,scam victim,SAR filed
+K21366,scam victim,SAR filed
+K21375,scam victim,SAR filed
+K21380,scam victim,SAR filed
+K21388,scam victim,SAR filed
+K21389,structurer,SAR filed
+K21410,structurer,SAR filed
+K21436,mule,SAR filed
+K21460,structurer,SAR filed
+K21478,mule,SAR filed
+K21486,scam victim,SAR filed
+K21489,mule,SAR filed
+K21493,mule,SAR filed
+K21499,mule,SAR filed
+K21501,scam victim,SAR filed
+K21503,structurer,SAR filed
+K21506,structurer,SAR filed
+K21515,scam victim,SAR filed
+K21533,scam victim,SAR filed
+K21535,scam victim,SAR filed
+K21553,mule,SAR filed
+K21554,scam victim,SAR filed
+K21579,mule,SAR filed
+K21616,mule,SAR filed
+K21624,structurer,SAR filed
+K21626,scam victim,SAR filed
+K21628,scam victim,SAR filed
+K21631,scam victim,SAR filed
+K21643,structurer,SAR filed
+K21678,scam victim,SAR filed
+K21688,mule,SAR filed
+K21692,scam victim,SAR filed
+K21703,scam victim,SAR filed
+K21728,structurer,SAR filed
+K21748,structurer,SAR filed
+K21760,structurer,SAR filed
+K21782,mule,SAR filed
+K21787,scam victim,SAR filed
+K21798,mule,SAR filed
+K21803,structurer,SAR filed
+K21804,scam victim,SAR filed
+K21828,structurer,SAR filed
+K21830,mule,SAR filed
+K21845,scam victim,SAR filed
+K21853,structurer,SAR filed
+K21897,scam victim,SAR filed
+K21902,structurer,SAR filed
+K21911,structurer,SAR filed
+K21919,scam victim,SAR filed
+K21922,scam victim,SAR filed
+K21932,scam victim,SAR filed
+K21960,scam victim,SAR filed
+K21964,scam victim,SAR filed
+K21965,mule,SAR filed
+K21979,mule,SAR filed
+K21981,scam victim,SAR filed
+K21984,structurer,SAR filed
+K22000,structurer,SAR filed
+K22006,structurer,SAR filed
+K22017,scam victim,SAR filed
+K22047,structurer,SAR filed
+K22057,scam victim,SAR filed
+K22067,scam victim,SAR filed
+K22080,structurer,SAR filed
+K22081,scam victim,SAR filed
+K22090,mule,SAR filed
+K22093,scam victim,SAR filed
+K22100,mule,SAR filed
+K22109,mule,SAR filed
+K22126,scam victim,SAR filed
+K22127,structurer,SAR filed
+K22137,scam victim,SAR filed
+K22145,mule,SAR filed
+K22184,structurer,SAR filed
+K22226,structurer,SAR filed
+K22231,structurer,SAR filed
+K22245,scam victim,SAR filed
+K22268,mule,SAR filed
+K22274,mule,SAR filed
+K22278,mule,SAR filed
+K22287,scam victim,SAR filed
+K22294,structurer,SAR filed
+K22320,scam victim,SAR filed
+K22322,structurer,SAR filed
+K22354,scam victim,SAR filed
+K22368,mule,SAR filed
+K22396,mule,SAR filed
+K22399,scam victim,SAR filed
+K22401,scam victim,SAR filed
+K22405,mule,SAR filed
+K22416,mule,SAR filed
+K22417,scam victim,SAR filed
+K22421,structurer,SAR filed
+K22442,mule,SAR filed
+K22458,structurer,SAR filed
+K22479,scam victim,SAR filed
+K22492,mule,SAR filed
+K22496,mule,SAR filed
+K22500,scam victim,SAR filed
+K22515,mule,SAR filed
+K22517,structurer,SAR filed
+K22539,scam victim,SAR filed
+K22573,scam victim,SAR filed
+K22585,scam victim,SAR filed
+K22617,structurer,SAR filed
+K22636,scam victim,SAR filed
+K22639,scam victim,SAR filed
+K22652,structurer,SAR filed
+K22653,scam victim,SAR filed
+K22691,structurer,SAR filed
+K22692,mule,SAR filed
+K22698,mule,SAR filed
+K22726,mule,SAR filed
+K22740,mule,SAR filed
+K22746,scam victim,SAR filed
+K22748,scam victim,SAR filed
+K22753,structurer,SAR filed
+K22791,mule,SAR filed
+K22795,structurer,SAR filed
+K22815,scam victim,SAR filed
+K22821,structurer,SAR filed
+K22825,scam victim,SAR filed
+K22830,scam victim,SAR filed
+K22853,scam victim,SAR filed
+K22862,scam victim,SAR filed
+K22864,mule,SAR filed
+K22887,scam victim,SAR filed
+K22897,scam victim,SAR filed
+K22913,structurer,SAR filed
+K22934,structurer,SAR filed
+K22939,scam victim,SAR filed
+K22940,scam victim,SAR filed
+K22951,structurer,SAR filed
+K22955,scam victim,SAR filed
+K22957,structurer,SAR filed
+K22959,scam victim,SAR filed
+K22997,structurer,SAR filed
