@@ -8,7 +8,7 @@ A SQL-based method for answering one of the most common questions in transaction
 
 I've done this analysis for real. Using SQL and Power BI, I tested where an alert rule should sit by comparing dollar thresholds and look-back windows against confirmed cases.
 
-Thresholds are easy to set by gut feel and hard to defend that way. Too low and analysts drown in alerts. Too high and real cases slip through. The only way to settle it is to test it, show the trade-off, and write down why you picked the rule you did. This project is a public rebuild of that method on synthetic data, so the numbers here are different from the real analysis.
+Thresholds are easy to set by gut feel and hard to defend that way. Too low and analysts drown in alerts. Too high and real cases slip through. The only way to settle it is to test it, show the trade-off, and write down why you picked the rule you did. This project is a public rebuild of that method on synthetic data, and none of the numbers here come from that work.
 
 — Angela Lara, CAMS
 
